@@ -473,9 +473,13 @@ By the end of this roadmap, your GitHub profile should showcase:
 
 **Difficulty:** ⭐ Beginner → ⭐⭐⭐⭐⭐ Expert	
 
+---
 
+## Clone Repository 
 
 ```txt
 git clone git@github.com:Gitanuj993/email-template.git
 cd email-template
 ```
+
+FOLLOW | STAR ⭐ | Contribute 
